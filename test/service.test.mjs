@@ -2,8 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { configuration } from '../stable-fast-3d/config.mjs';
-import { createService, longFetch, MEMO } from '../stable-fast-3d/service.mjs';
+import { configuration } from '../extensions/stable-fast-3d/config.mjs';
+import { createService, longFetch, MEMO } from '../extensions/stable-fast-3d/service.mjs';
 import { fixture, journal, Lock, readyResponse, glbResponse, glb } from './support.mjs';
 
 const args = { image: '/tmp/placeholder' };

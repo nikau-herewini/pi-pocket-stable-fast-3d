@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { configuration, hash } from '../stable-fast-3d/config.mjs';
+import { configuration, hash } from '../extensions/stable-fast-3d/config.mjs';
 import { values } from './support.mjs';
 
 test('connection hash ignores object key order but not array order', () => {

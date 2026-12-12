@@ -2,8 +2,8 @@ import { deflateSync } from 'node:zlib';
 import { mkdtemp, mkdir, rm, writeFile, readFile, rename } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { configuration } from '../stable-fast-3d/config.mjs';
-import { createService } from '../stable-fast-3d/service.mjs';
+import { configuration } from '../extensions/stable-fast-3d/config.mjs';
+import { createService } from '../extensions/stable-fast-3d/service.mjs';
 
 export function png(width = 256, height = 256) {
   const chunk = (type, bytes) => {

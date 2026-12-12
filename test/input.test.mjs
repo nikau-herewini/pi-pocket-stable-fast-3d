@@ -2,9 +2,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdir, symlink, truncate, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { imageInfo, readImage } from '../stable-fast-3d/input.mjs';
-import { hash } from '../stable-fast-3d/config.mjs';
-import { processedDirectory, recordGeneratedImage } from '../stable-fast-3d/sources.mjs';
+import { imageInfo, readImage } from '../extensions/stable-fast-3d/input.mjs';
+import { hash } from '../extensions/stable-fast-3d/config.mjs';
+import { processedDirectory, recordGeneratedImage } from '../extensions/stable-fast-3d/sources.mjs';
 import { fixture, png } from './support.mjs';
 
 function pngHeader(width, height) {

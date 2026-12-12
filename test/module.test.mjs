@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import create, { ImageSources, pocketApi } from '../stable-fast-3d.ts';
+import create, { ImageSources, pocketApi } from '../extensions/stable-fast-3d.ts';
 import { BACKGROUND_CONTEXT } from '@earendil-works/chord/context';
 import { createModels } from '@earendil-works/pi-ai/models';
 import { AssistantEntry, createRegistry, defineExtension, defineTool, Harness, MemoryStorage, ToolTask } from '@earendil-works/pi-durable';

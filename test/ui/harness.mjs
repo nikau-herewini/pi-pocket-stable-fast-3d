@@ -7,11 +7,11 @@ import puppeteer from 'puppeteer-core';
 export async function browserFixture(t, { width = 390, height = 844, failLoad = false, applyStyle = true } = {}) {
   const state = { values: { endpoint: 'http://stable-fast-3d:8000', timeoutMinutes: 30 }, patches: [], failLoad, failSave: false };
   const files = new Map([
-    ['/extension.js', new URL('../../stable-fast-3d-browser/index.js', import.meta.url)],
+    ['/extension.js', new URL('../../extensions/stable-fast-3d-browser/index.js', import.meta.url)],
     ['/preact.js', import.meta.resolve('preact')],
     ['/hooks.js', import.meta.resolve('preact/hooks')],
     ['/htm.js', import.meta.resolve('htm')],
-    ['/style.css', new URL('../../stable-fast-3d-browser/style.css', import.meta.url)],
+    ['/style.css', new URL('../../extensions/stable-fast-3d-browser/style.css', import.meta.url)],
   ]);
   const server = createServer(async (request, response) => {
     try {
